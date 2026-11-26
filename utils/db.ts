@@ -71,14 +71,14 @@ export type Settings = typeof initialSettings;
 
 export const uniModals: Model[] = [
     {
-        id: 'gemini-3.8-flash',
-        name: 'Gemini 3.8 Flash',
+        id: 'gemini-4-hydrogen',
+        name: 'Gemini 4 Hydrogen',
         provider: 'google',
         type: 'universal'
     },
     {
-        id: 'gemini-4-hydrogen',
-        name: 'Gemini 4 Hybrogen',
+        id: 'gemini-4-neon',
+        name: 'Gemini 4 Neon',
         provider: 'google',
         type: 'universal'
     }
